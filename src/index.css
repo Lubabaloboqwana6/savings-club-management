@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  @apply bg-slate-50 text-slate-800 font-sans antialiased;
+  margin: 0;
+  min-height: 100vh;
+  font-feature-settings: 'cv02', 'cv03', 'cv04', 'tnum' 0;
+}
+
+h1, h2, h3, h4 {
+  @apply text-slate-900 font-semibold;
+  line-height: 1.2;
+}
+
+::selection {
+  @apply bg-navy-200 text-navy-950;
+}
+
+/* Custom thin scrollbars for a financial-software feel */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: theme('colors.slate.300') transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 rounded-full;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-400;
+}
+
+/* Accessible focus outline everywhere */
+:focus-visible {
+  @apply outline-none shadow-focus rounded-sm;
+}

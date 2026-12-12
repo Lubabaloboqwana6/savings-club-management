@@ -1,0 +1,128 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,jsx}'],
+  theme: {
+    extend: {
+      fontFamily: {
+        sans: [
+          'Inter',
+          'ui-sans-serif',
+          'system-ui',
+          '-apple-system',
+          'Segoe UI',
+          'Roboto',
+          'Helvetica Neue',
+          'Arial',
+          'sans-serif',
+        ],
+        mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace'],
+      },
+      colors: {
+        navy: {
+          50: '#f2f5fa',
+          100: '#e4eaf4',
+          200: '#c8d5e9',
+          300: '#9db7d9',
+          400: '#6a92c2',
+          500: '#4472ab',
+          600: '#31598f',
+          700: '#274773',
+          800: '#1f3a5f',
+          900: '#16294a',
+          950: '#0e1b33',
+        },
+        green: {
+          50: '#effaf3',
+          100: '#d9f2e3',
+          200: '#b7e4cb',
+          300: '#86cfab',
+          400: '#52b387',
+          500: '#2e9a6b',
+          600: '#1f7c56',
+          700: '#1a6446',
+          800: '#175039',
+          900: '#134130',
+          950: '#08241b',
+        },
+        amber: {
+          50: '#fff9eb',
+          100: '#fef0c7',
+          200: '#fde08a',
+          300: '#fdca4a',
+          400: '#fbb524',
+          500: '#f59e0b',
+          600: '#d97706',
+          700: '#b45309',
+          800: '#92400e',
+          900: '#78350f',
+          950: '#451a03',
+        },
+        red: {
+          50: '#fef2f2',
+          100: '#fee2e2',
+          200: '#fecaca',
+          300: '#fca5a5',
+          400: '#f87171',
+          500: '#ef4444',
+          600: '#dc2626',
+          700: '#b91c1c',
+          800: '#991b1b',
+          900: '#7f1d1d',
+          950: '#450a0a',
+        },
+        slate: {
+          50: '#f8fafc',
+          100: '#f1f5f9',
+          200: '#e2e8f0',
+          300: '#cbd5e1',
+          400: '#94a3b8',
+          500: '#64748b',
+          600: '#475569',
+          700: '#334155',
+          800: '#1e293b',
+          900: '#0f172a',
+          950: '#020617',
+        },
+      },
+      boxShadow: {
+        card: '0 1px 2px 0 rgb(15 23 42 / 0.05), 0 1px 3px 0 rgb(15 23 42 / 0.08)',
+        raised:
+          '0 2px 4px -1px rgb(15 23 42 / 0.06), 0 4px 12px -2px rgb(15 23 42 / 0.10)',
+        overlay:
+          '0 8px 30px -4px rgb(15 23 42 / 0.18), 0 20px 50px -12px rgb(15 23 42 / 0.25)',
+        focus: '0 0 0 3px rgba(49, 89, 143, 0.18)',
+      },
+      borderRadius: {
+        card: '0.75rem',
+      },
+      spacing: {
+        4.5: '1.125rem',
+        18: '4.5rem',
+      },
+      keyframes: {
+        'fade-in': {
+          from: { opacity: '0', transform: 'translateY(4px)' },
+          to: { opacity: '1', transform: 'translateY(0)' },
+        },
+        'scale-in': {
+          from: { opacity: '0', transform: 'scale(0.97)' },
+          to: { opacity: '1', transform: 'scale(1)' },
+        },
+        'slide-in': {
+          from: { opacity: '0', transform: 'translateX(12px)' },
+          to: { opacity: '1', transform: 'translateX(0)' },
+        },
+        shimmer: {
+          '100%': { transform: 'translateX(100%)' },
+        },
+      },
+      animation: {
+        'fade-in': 'fade-in 0.2s ease-out',
+        'scale-in': 'scale-in 0.18s ease-out',
+        'slide-in': 'slide-in 0.22s ease-out',
+        shimmer: 'shimmer 1.4s infinite',
+      },
+    },
+  },
+  plugins: [],
+}
